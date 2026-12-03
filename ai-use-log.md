@@ -5,9 +5,10 @@
 ||||julkinen / sisäinen / kielletty|||käytetty / muokattu / hylätty|
 |15.11.2026|Claude / Sonnet 5.5|P1-konseptipaketin luonnos, konsepti C, riskien luonnostelu|julkinen|Dokumenttiluonnos ja tekoälyn ehdotus konseptista C|Vertailu P0:aan ja tehtävänantoon, arvioin konseptit omaa tarvettani ajatellen|muokattu: A ja B omia, C otettu vertailuun|
 |15.11.2026|Claude / Sonnet 5.5|Konsepti C: ohjattu polku, mitoitus, värit, pohja, hienosäätö, kuvanmuunnos|julkinen|Vastaehdotus ja riskit|Arvioin työmäärän (n. 45 h), kuvanmuunnoksen laadun ja tekijänoikeudet|muokattu: mitoitusvaihe liitetty A:han ja B:hen, kuvanmuunnos hylätty prototyypistä|
-|15.11.2026|Claude / Sonnet 5.5|Saavutettavuusriskit (WCAG 2.2: 1.4.1, 2.5.7, 2.5.8) ja kontrastilaskelmat|julkinen|Riskilista ja kontrastisuhteet|WCAG-kriteerit tarkistettu W3C:n sivuilta. |käytetty|
-|15.11.2026|Claude / Sonnet 5.5|Rautalankamallien esimerkkiluonnokset|julkinen |Esimerkkikuvat konsepteista A–C|Vertasin omiin Figma-piirroksiini|hylätty: tein A:n, B:n ja yhteiset näkymät itse Figmalla. käytetty: C:n luonnos pidetty merkittynä tekoälyn tuotoksena|
-||||||||
+|15.11.2026|Claude / Sonnet 5.5|Saavutettavuusriskit (WCAG 2.2: 1.4.1, 2.5.7, 2.5.8) ja kontrastilaskelmat|julkinen|Riskilista ja kontrastisuhteet|WCAG-kriteerit tarkistettu W3C:n sivuilta.|käytetty|
+|15.11.2026|Claude / Sonnet 5.5|Rautalankamallien esimerkkiluonnokset|julkinen|Esimerkkikuvat konsepteista A–C|Vertasin omiin Figma-piirroksiini|hylätty: tein A:n, B:n ja yhteiset näkymät itse Figmalla. käytetty: C:n luonnos pidetty merkittynä tekoälyn tuotoksena|
+|3.12.2026|Claude / Sonnet 5.5|A- ja B-prototyyppien koodipohjan luonti P1-konsepteista|julkinen|HTML/CSS/JS-prototyypit, kuvitteellinen data|Testasin puhelimella ja vertasin P1-konsepteihin; tein repon, tagin ja Pagesin itse|käytetty|
+|3.12.2026|Claude / Sonnet 5.5|P2-dokumentin luonnostelu ja taulukot|julkinen|Dokumenttiluonnos|Vertasin tehtävänantoon ja kriteereihin; poistin tarpeettomat osat|muokattu: poistettu toistuvia ja tarpeettomia osioita|
 
 ## Rajat
 
