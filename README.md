@@ -1,19 +1,18 @@
-# Full Stack Frontend -aloitusprojekti 2026.09.01
+# Knittee-frontend
 
-Tämä Moodlesta ladattava lähtöprojekti on teknologianeutraali, riippuvuuksista vapaa selainkäyttöliittymä. Sen tarkoitus on varmistaa, että jokainen opiskelija voi aloittaa turvallisesti myös silloin, kun projektin varsinainen framework- tai yritysympäristö ei ole vielä käytettävissä.
+Kirjoneulemallien suunnittelutyökalu (Full Stack -sovelluskehitys: Frontend, henkilökohtainen projekti). Pohjana kurssin riippuvuuksista vapaa lähtöprojekti; käyttöliittymä on tehty ilman frameworkia selaimen omilla rajapinnoilla.
 
-## Tuettu ympäristö
+## Ympäristö
 
 - moderni selain
-- Node.js 24 tai uudempi paikallista palvelinta, testejä ja build-esimerkkiä varten
+- Node.js 24 tai uudempi
 
 ## Käynnistys
 
 ```sh
-npm start
+npm start          # kehitys: http://localhost:8080
+npm run preview    # koonti dist/-kansioon ja sen esikatselu
 ```
-
-Avaa selaimessa `http://localhost:8080`.
 
 ## Tarkistus
 
@@ -23,8 +22,24 @@ npm test
 npm run build
 ```
 
-Luo tiedostoista oma Git-repositorio ja tallenna ensimmäisen commitin SHA lähtötunnisteeksi. Sovita rakenne valittuun frontend-teknologiaan projektisuunnitelman hyväksymisen jälkeen.
+Samat tarkistukset ajetaan GitHub Actionsissa jokaiselle pull requestille (`.github/workflows/ci.yml`). Main-haaraan ei voi yhdistää, jos tarkistus epäonnistuu.
 
-Älä tallenna repositorioon salasanoja, tokeneita, henkilötietoja, asiakastietoja, yrityksen luottamuksellista aineistoa tai tuotantolokeja. Käytä vain synteettistä testidataa.
+## Rakenne
 
-Lisenssi: Apache-2.0.
+```
+index.html            sivupohja
+src/main.mjs          käynnistys
+src/components/       peruskomponentit
+src/styles/           Material-teeman muuttujat ja asettelu
+src/tests/            testit
+docs/adr/             arkkitehtuuripäätökset
+docs/design/          Material Theme Builder -vienti
+```
+
+Tarkempi kuvaus: [src/README.md](src/README.md).
+
+## Tietosuoja
+
+Repositorioon ei tallenneta salasanoja, tokeneita tai henkilötietoja. Vain synteettistä testidataa.
+
+Lähtöprojektin lisenssi: Apache-2.0.
