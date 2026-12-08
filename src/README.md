@@ -10,3 +10,14 @@
 | `tests/` | Yksikkö-, komponentti- ja polkutestit (`*.test.mjs`) |
 
 Kansio luodaan, kun siihen tulee ensimmäinen tiedosto. `main.mjs` käynnistää sovelluksen.
+
+## Tila ja palvelut (ADR-004)
+
+| Tiedosto | Tehtävä |
+|-|-|
+| `state/pattern.mjs` | Mallin luonti, mitat, ruutujen muutos (puhtaita funktioita) |
+| `state/motifs.mjs` | Valmiit motiivit datana |
+| `state/placement.mjs` | Motiivin sijoittelu ja toistot |
+| `state/history.mjs` | Kumoa ja tee uudelleen |
+| `state/library.mjs` | Omat suunnitelmat ja vain luettavat ohjeet |
+| `services/storage.mjs` | localStorage-tallennus ja virhetilat; taustajärjestelmä vaihdettavissa |
