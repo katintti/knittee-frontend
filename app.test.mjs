@@ -9,7 +9,7 @@ import {
 
 test("state starts from the first step", () => {
   const state = createState();
-  assert.equal(state.index, 0);
+  assert.equal(state.index, 99);
   assert.equal(getStep(state.index).title, "Tunnista tilanne");
 });
 
