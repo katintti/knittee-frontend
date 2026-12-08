@@ -1,0 +1,285 @@
+/* Mallilista, editori ja ruudukko. Kuvion värit ovat langan värejä, eivät teeman värejä,
+   joten ne ovat samat vaalealla ja tummalla teemalla. Väri ei ole ainoa tieto: jokaisella
+   värillä on myös symboli (WCAG 1.4.1). */
+:root {
+  --yarn-valkoinen: #ffffff;
+  --yarn-valkoinen-ink: #1f2933;
+  --yarn-punainen: #b3261e;
+  --yarn-punainen-ink: #ffffff;
+  --yarn-sininen: #1f4e8c;
+  --yarn-sininen-ink: #ffffff;
+  --yarn-keltainen: #e8b100;
+  --yarn-keltainen-ink: #1f2933;
+  --cell-height: 1.5rem; /* 24 px, ADR-003 */
+}
+
+.button.tonal {
+  color: var(--md-on-secondary-container);
+  background: var(--md-secondary-container);
+}
+
+.button.text {
+  padding-inline: var(--space-2);
+  color: var(--md-primary);
+  background: transparent;
+}
+
+.button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-block: var(--space-3);
+}
+
+.meta,
+.source,
+.privacy,
+.empty,
+.list-meta {
+  color: var(--md-on-surface-variant);
+}
+
+#download {
+  margin-bottom: var(--space-3);
+}
+
+/* Mallilista */
+.library-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.library-head h2 {
+  margin: 0;
+}
+
+.draft-note {
+  margin-block: var(--space-3);
+  padding: var(--space-3);
+  border-radius: var(--radius-m);
+  color: var(--md-on-tertiary-container);
+  background: var(--md-tertiary-container);
+}
+
+.draft-note p {
+  margin: 0 0 var(--space-2);
+}
+
+.list {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.list-item {
+  display: flex;
+  width: 100%;
+  min-height: var(--target-min);
+  flex-direction: column;
+  align-items: flex-start;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--md-outline-variant);
+  border-radius: var(--radius-m);
+  color: inherit;
+  background: var(--md-surface);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.list-title {
+  font-weight: 600;
+}
+
+/* Työkalut */
+.tools fieldset {
+  margin: 0 0 var(--space-3);
+  padding: 0;
+  border: 0;
+}
+
+.tools legend {
+  margin-bottom: var(--space-1);
+  font-weight: 600;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.chip {
+  position: relative;
+}
+
+.chip input {
+  position: absolute;
+  opacity: 0;
+}
+
+.chip span {
+  display: inline-flex;
+  min-height: var(--target-min);
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-1) var(--space-3);
+  border: 1px solid var(--md-outline);
+  border-radius: var(--radius-s);
+  cursor: pointer;
+}
+
+.chip input:checked + span {
+  border-color: var(--md-primary);
+  color: var(--md-on-secondary-container);
+  background: var(--md-secondary-container);
+  font-weight: 600;
+}
+
+.chip input:checked + span::before {
+  content: "✓";
+}
+
+.chip input:focus-visible + span {
+  outline: 3px solid var(--md-primary);
+  outline-offset: 2px;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+  gap: var(--space-2);
+}
+
+.field label {
+  display: block;
+  margin-bottom: var(--space-1);
+}
+
+.field input {
+  width: 100%;
+  min-height: var(--target-min);
+  padding: var(--space-2);
+  border: 1px solid var(--md-outline);
+  border-radius: var(--radius-s);
+  color: var(--md-on-surface);
+  background: var(--md-surface);
+  font: inherit;
+}
+
+/* Ruudukko: ruutu on leveämpi kuin korkea silmukkatiheyden mukaan */
+.grid-scroll {
+  overflow: auto;
+  padding: var(--space-1);
+}
+
+.pattern-grid {
+  display: grid;
+  width: max-content;
+  grid-template-columns: repeat(var(--cols), calc(var(--cell-height) * var(--cell-ratio)));
+  grid-auto-rows: var(--cell-height);
+  border: 1px solid var(--md-outline);
+  touch-action: manipulation;
+}
+
+.cell {
+  padding: 0;
+  border: 0;
+  border-right: 1px solid var(--md-outline-variant);
+  border-bottom: 1px solid var(--md-outline-variant);
+  font: inherit;
+  font-size: 0.7rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.cell[aria-disabled="true"] {
+  cursor: default;
+}
+
+.cell:focus-visible {
+  position: relative;
+  z-index: 1;
+  outline: 3px solid var(--md-primary);
+  outline-offset: 0;
+}
+
+.cell[data-color="valkoinen"],
+.swatch[data-color="valkoinen"] { color: var(--yarn-valkoinen-ink); background: var(--yarn-valkoinen); }
+.cell[data-color="punainen"],
+.swatch[data-color="punainen"] { color: var(--yarn-punainen-ink); background: var(--yarn-punainen); }
+.cell[data-color="sininen"],
+.swatch[data-color="sininen"] { color: var(--yarn-sininen-ink); background: var(--yarn-sininen); }
+.cell[data-color="keltainen"],
+.swatch[data-color="keltainen"] { color: var(--yarn-keltainen-ink); background: var(--yarn-keltainen); }
+
+.swatch {
+  display: inline-grid;
+  width: 1.5rem;
+  height: 1.5rem;
+  place-items: center;
+  border: 1px solid var(--md-outline);
+  border-radius: 50%;
+  font-size: 0.8rem;
+}
+
+/* Esikatselu: SVG-kuva ja samat tiedot tekstinä */
+.preview-figure {
+  margin: var(--space-3) 0;
+  padding: var(--space-3);
+  border: 1px solid var(--md-outline-variant);
+  border-radius: var(--radius-m);
+  background: var(--md-surface);
+}
+
+.preview-figure svg {
+  display: block;
+  width: 100%;
+  max-width: 48rem;
+  height: auto;
+}
+
+.preview-figure figcaption {
+  margin-top: var(--space-2);
+  color: var(--md-on-surface-variant);
+}
+
+.yarn[data-color="valkoinen"] { fill: var(--yarn-valkoinen); }
+.yarn[data-color="punainen"] { fill: var(--yarn-punainen); }
+.yarn[data-color="sininen"] { fill: var(--yarn-sininen); }
+.yarn[data-color="keltainen"] { fill: var(--yarn-keltainen); }
+
+.tile-frame {
+  fill: none;
+  stroke: #1f2933;
+  stroke-width: 1.5;
+  stroke-dasharray: 6 4;
+}
+
+.facts {
+  padding-left: var(--space-4);
+}
+
+.facts li {
+  margin-bottom: var(--space-1);
+}
+
+.yarn-symbols text {
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+
+.yarn-symbols [data-color="valkoinen"] { fill: var(--yarn-valkoinen-ink); }
+.yarn-symbols [data-color="punainen"] { fill: var(--yarn-punainen-ink); }
+.yarn-symbols [data-color="sininen"] { fill: var(--yarn-sininen-ink); }
+.yarn-symbols [data-color="keltainen"] { fill: var(--yarn-keltainen-ink); }
