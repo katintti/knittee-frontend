@@ -10,6 +10,7 @@
 |3.12.2026|Claude / Sonnet 5.5|A- ja B-prototyyppien koodipohjan luonti P1-konsepteista|julkinen|HTML/CSS/JS-prototyypit, kuvitteellinen data|Testasin puhelimella ja vertasin P1-konsepteihin; tein repon, tagin ja Pagesin itse|käytetty|
 |3.12.2026|Claude / Sonnet 5.5|P2-dokumentin luonnostelu ja taulukot|julkinen|Dokumenttiluonnos|Vertasin tehtävänantoon ja kriteereihin; poistin tarpeettomat osat|muokattu: poistettu toistuvia ja tarpeettomia osioita|
 |8.12.2026|Claude / Sonnet 5.5|ADR-002 täydentäminen, osiot: ylläpito ja kompromissit|julkinen|Tekstiluonnos P2-dokumentin ja B-prototyypin koodin pohjalta|Vertasin P2-testituloksiin ja B-prototyypin toimintaan|muokattu: ehdotus lyhennetty ja tiivistetty vain oleellisiin asioihin|
+|8.12.2026|Claude / Sonnet 5.5|GitHub Actions: lint, testit, build|julkinen|.gitignore ja ci.yml -tiedostojen sisältö|Luettu ja tarkistettu tiedostojen sisältö|käytetty|
 
 ## Rajat
 
