@@ -1,0 +1,77 @@
+/* Material-teeman värit (Material Theme Builder, siemenväri #C23361).
+   Lähde: docs/design/material-theme.json. Komponentit käyttävät vain näitä muuttujia,
+   joten teeman voi vaihtaa muuttamatta komponenttien tyylejä. */
+:root {
+  color-scheme: light dark;
+  --md-primary: #8D4959;
+  --md-on-primary: #FFFFFF;
+  --md-primary-container: #FFD9DF;
+  --md-on-primary-container: #713342;
+  --md-secondary: #75565C;
+  --md-on-secondary: #FFFFFF;
+  --md-secondary-container: #FFD9DF;
+  --md-on-secondary-container: #5B3F45;
+  --md-tertiary: #7A5732;
+  --md-on-tertiary: #FFFFFF;
+  --md-tertiary-container: #FFDCBC;
+  --md-on-tertiary-container: #60401D;
+  --md-error: #BA1A1A;
+  --md-on-error: #FFFFFF;
+  --md-error-container: #FFDAD6;
+  --md-on-error-container: #93000A;
+  --md-surface: #FFF8F7;
+  --md-on-surface: #22191B;
+  --md-on-surface-variant: #524345;
+  --md-outline: #847375;
+  --md-outline-variant: #D6C2C4;
+  --md-surface-container-low: #FFF0F1;
+  --md-surface-container: #FBEAEB;
+  --md-surface-container-high: #F5E4E6;
+  --md-inverse-surface: #382E2F;
+  --md-inverse-on-surface: #FEEDEE;
+  --md-inverse-primary: #FFB1C1;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2rem;
+  --radius-s: 0.5rem;
+  --radius-m: 0.75rem;
+  --radius-l: 1rem;
+  --target-min: 2.75rem;
+  --content-max: 72rem;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --md-primary: #FFB1C1;
+    --md-on-primary: #551D2C;
+    --md-primary-container: #713342;
+    --md-on-primary-container: #FFD9DF;
+    --md-secondary: #E4BDC3;
+    --md-on-secondary: #43292E;
+    --md-secondary-container: #5B3F45;
+    --md-on-secondary-container: #FFD9DF;
+    --md-tertiary: #ECBE91;
+    --md-on-tertiary: #462A09;
+    --md-tertiary-container: #60401D;
+    --md-on-tertiary-container: #FFDCBC;
+    --md-error: #FFB4AB;
+    --md-on-error: #690005;
+    --md-error-container: #93000A;
+    --md-on-error-container: #FFDAD6;
+    --md-surface: #191113;
+    --md-on-surface: #EFDEE0;
+    --md-on-surface-variant: #D6C2C4;
+    --md-outline: #9F8C8F;
+    --md-outline-variant: #524345;
+    --md-surface-container-low: #22191B;
+    --md-surface-container: #261D1F;
+    --md-surface-container-high: #312829;
+    --md-inverse-surface: #EFDEE0;
+    --md-inverse-on-surface: #382E2F;
+    --md-inverse-primary: #8D4959;
+  }
+}

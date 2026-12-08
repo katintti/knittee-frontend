@@ -1,0 +1,89 @@
+/* Sivupohja: asettelu, typografia, fokus ja liikkeen vähentäminen.
+   Värit tulevat aina tokens.css-muuttujista. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  line-height: 1.5;
+  color: var(--md-on-surface);
+  background: var(--md-surface);
+}
+
+:focus-visible {
+  outline: 3px solid var(--md-primary);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+}
+
+.skip-link:focus {
+  left: var(--space-3);
+  top: var(--space-3);
+  z-index: 10;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-s);
+  color: var(--md-on-primary);
+  background: var(--md-primary);
+}
+
+.app-header,
+.app-main {
+  width: min(var(--content-max), calc(100% - 2 * var(--space-3)));
+  margin-inline: auto;
+}
+
+.app-header {
+  padding-block: var(--space-4) var(--space-3);
+}
+
+.app-header h1 {
+  margin: 0;
+  color: var(--md-primary);
+}
+
+.app-header p {
+  margin: var(--space-1) 0 0;
+  color: var(--md-on-surface-variant);
+}
+
+.card {
+  padding: var(--space-4);
+  border: 1px solid var(--md-outline-variant);
+  border-radius: var(--radius-l);
+  background: var(--md-surface-container-low);
+}
+
+.button {
+  min-height: var(--target-min);
+  padding: var(--space-2) var(--space-4);
+  border: 0;
+  border-radius: 999px;
+  color: var(--md-on-primary);
+  background: var(--md-primary);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.status {
+  min-height: 1.5em;
+  color: var(--md-on-surface-variant);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
