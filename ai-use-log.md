@@ -11,6 +11,9 @@
 |3.12.2026|Claude / Sonnet 5.5|P2-dokumentin luonnostelu ja taulukot|julkinen|Dokumenttiluonnos|Vertasin tehtävänantoon ja kriteereihin; poistin tarpeettomat osat|muokattu: poistettu toistuvia ja tarpeettomia osioita|
 |8.12.2026|Claude / Sonnet 5.5|ADR-002 täydentäminen, osiot: ylläpito ja kompromissit|julkinen|Tekstiluonnos P2-dokumentin ja B-prototyypin koodin pohjalta|Vertasin P2-testituloksiin ja B-prototyypin toimintaan|muokattu: ehdotus lyhennetty ja tiivistetty vain oleellisiin asioihin|
 |8.12.2026|Claude / Sonnet 5.5|GitHub Actions: lint, testit, build|julkinen|.gitignore ja ci.yml -tiedostojen sisältö|Luettu ja tarkistettu tiedostojen sisältö|käytetty|
+|8.12.2026|Claude / Opus 5.5|Projektirakenne ja teema|julkinen|src/-rakenne, tokens.css teemasta, lint/build/server-päivitykset, kontrastitesti|Ajettu testit paikallisesti, avattu sivu selaimessa ja kokeiltu manuaalisesti toimintaa|käytetty|
+|8.12.2026|Claude / Sonnet 5.5|ADR-004 luonnos omien päätösten pohjalta|julkinen|ADR-004 luonnos|Kirjattu luonnokseen omat päätökset|muokattu: päätökset ja niiden perustelut lisätty |
+|8.12.2026|Claude / Opus 5.5|Editorin koodi|julkinen|Tila- ja laskentafunktiot, tallennuspalvelu, käyttöliittymä, esikatselu ja testit|Ajettu testit paikallisesti, avattu sivu selaimessa ja kokeiltu manuaalisesti toimintaa|muokattu: ensimmäisestä versiosta esikatselu puuttui, seuraavasta värimerkinnät esikatselusivulla puuttuivat: korjattu|
 
 ## Rajat
 
