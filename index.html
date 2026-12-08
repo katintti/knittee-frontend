@@ -3,9 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
   <title>Knittee – kirjoneulemallit</title>
   <link rel="stylesheet" href="./src/styles/tokens.css">
   <link rel="stylesheet" href="./src/styles/base.css">
+  <link rel="stylesheet" href="./src/styles/editor.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Siirry sisältöön</a>
@@ -13,11 +15,9 @@
     <h1>Knittee</h1>
     <p>Kirjoneulemallien suunnittelu</p>
   </header>
-  <main id="main" class="app-main">
-    <section class="card" aria-labelledby="start-title">
-      <h2 id="start-title">Mallit</h2>
-      <p id="status"></p>
-    </section>
+  <main id="main" class="app-main" tabindex="-1">
+    <p id="status"></p>
+    <div id="view"></div>
   </main>
   <script type="module" src="./src/main.mjs"></script>
 </body>
