@@ -1,0 +1,12 @@
+ADR: frontend-ratkaisu
+
+Tunniste ja päivämäärä: ADR-004, 8.12.2026
+Päätös: Editorin tila on yksi tilaobjekti (src/state/), josta ruudukko piirretään. Mallit tallennetaan selaimen localStorageen listana, ja keskeneräinen malli tallentuu automaattisesti luonnoksena. Kumoa/tee uudelleen -historia alkaa alusta sivun avauksessa.
+Ratkaistava ongelma: Käyttäjä ei saa menettää keskeneräistä mallia sivun vahingossa tapahtuvassa päivityksessä tai selaimen sulkeutuessa. Knittee sisältää sekä käyttäjän omia suunnitelmia että tallennettuja muiden tekemiä ohjeita.
+Vaihtoehdot: (1) tila vain muistissa, (2) tila DOMissa, (3) tila tilaobjektissa ja tallennus localStorageen, (4) historian tallennus myös päivityksen yli.
+Valintakriteerit: datan säilyminen, testattavuus, tietosuoja, toteutuksen työmäärä, ylläpidettävyys.
+Päätöksen perustelu: Luonnos säilytetään käyttömukavuuden vuoksi, käyttäjällä voisi olla runsaasti muutoksia tehtynä ruudukkoon, ja mikäli hän vahingossa sulkisi tai päivittäisi selaimen ennen tallennusta niin muutokset katoaisivat kokonaan. Tila pidetään omassa objektissaan DOM:n sijaan jotta laskenta voidaan testata ilman selainta. Sivun historiaa ei säilytetä päivityksen yli yksinkertaisemman toteutuksen ja pienemmän tallennettavan datamäärän vuoksi. 
+Mallin tyypit: oma suunnitelma (muokattava) ja tallennettu ohje (vain luettava, ei muokkausta eikä kopiointia). Ohjeella on lähde (nimi tai linkki), jotta se on merkitty toisen tekemäksi.
+Saavutettavuus-, tietoturva-, suorituskyky- ja ylläpitovaikutukset: Tietoturva: mallit tallentuvat vain tähän selaimeen. Mallien nimiin ei saa kirjoittaa henkilötietoja, ja käyttäjälle näytetään siitä maininta. Kaikki malleista tuleva teksti näytetään textContentilla, ei HTML:nä. Tallennusvirhe (tila täynnä, yksityinen selaus) käsitellään virheviestillä ja mallin lataamisella tiedostona. Ylläpito: laskenta ja tilasiirtymät ovat puhtaita funktioita, jotka voidaan testata ilman selainta.
+Hyväksytyt kompromissit: Historia ei säily sivun päivityksen yli. localStoragen koko on rajallinen. Mallit eivät siirry laitteelta toiselle ennen backendiä. Tallennettua ohjetta ei voi käyttää oman suunnitelman pohjana, käyttäjä voi tarvittaessa piirtää oman version itse.
+Milloin päätös arvioidaan uudelleen: Kun backend liitetään, tai jos tallennustila loppuu käytännössä kesken.
